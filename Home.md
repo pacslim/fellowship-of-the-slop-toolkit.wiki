@@ -40,10 +40,11 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [PROMPTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides) | Consistent characters, music, video, promotion and AI teamwork |
 | [PROJECTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects) | Radio, TV, games, music and challenges. Several are [open to join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join) |
-| [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
+| [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | Four [free characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) | How the Fellowship began, with a source for every step |
 | [CHANGELOG.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates) | What changed on the site and in the playlist, and why |
+| [VOLUNTEER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help) | How to help: share your graphics card, or a minute of your time |
 | [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |
 | [CREDITS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits) | Who made what, and where the information comes from |
 | [MAINTAINING.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running) | How to run, copy or continue all of this yourself |

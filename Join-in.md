@@ -1,3 +1,5 @@
+Want to help in another way, for example with your graphics card? See [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help).
+
 **[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.
 
 - **Tool or repo:** the name, the official link and what it's good for.
