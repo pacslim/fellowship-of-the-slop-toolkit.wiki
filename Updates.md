@@ -10,6 +10,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
+- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
