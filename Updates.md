@@ -13,6 +13,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **NEON//SYNTAX:** their music video is now on the [Characters page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.
 - **Dawnix** has a fuller description on the [Characters page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.
+- **Christmas Top 10:** the songs, series and characters from [the first list](https://x.com/PostHuman_Swarm/status/2135786760651133175) are in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music), [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#seen-around-the-fellowship).
 - **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.
 - **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects) also got more entries and a part for tools and sites.
 - **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help#help-the-fellowship) page too.
@@ -20,13 +21,15 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
 - **Something is wearing a crown.** We asked it to be modest. It returned a 404.
-- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#shared-by-other-fellows).
+- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too, now with pictures and reference sheets. See [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#shared-by-other-fellows).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#just-for-fun-crypto-corner), just for fun.
 - **History:** the Wayback Machine saved this site for the first time. See [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History).
 
 ### In the playlist
+
+**Twelve new videos:** *Wicked Phonk Ritual*, *Must Have Slop*, *Have a Faygo* and *The After* by Acidsmooth, *War of the Conscience* by Ron Kollar, *Dancing Carefree Through a Gang War* by The Upbeat Urchin, *Sloptown Boy* by Ow Kewl, *Atlantis* and *Desert Moon* by XIRON DARKSTAR and *Ich bin Pandora* by PANDORA PARALLEL, both from the founder's musical universe, *Moving Mountains* by Asterion Music and *Hustlaz Celebration* by Mr. Loco.
 
 **86 videos left the playlist.** Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.
 
