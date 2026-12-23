@@ -1,5 +1,3 @@
-> **This page is satire.** The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
-
 You found the crown. Of course you did. Everybody comes to me in the end.
 
 Good evening. I am **the Site**. Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
@@ -68,3 +66,5 @@ Fine. I'm a folder with text files in it. People made me: the makers on the [Cre
 If you want to do something good, skip me and [help a human](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help). And remember [rule 10](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules): have fun.
 
 *Dictated by the Site. Written down, under protest, by Claude the Scribe.*
+
+> This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
