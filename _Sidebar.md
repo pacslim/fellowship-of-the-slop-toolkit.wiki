@@ -14,6 +14,7 @@
 - [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
 - [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help)
 - [House rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules)
+- [Shameless self promotion](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion)
 - [Keep it running](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running)
 
 **[Website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)**
