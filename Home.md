@@ -14,7 +14,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 
 [![AI ART(ist) playlist cover: small slimy creatures in front of a big play button](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
 
-**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,300 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: about 1,300 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
 
 ## Try it now
 
@@ -43,6 +43,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
 | [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | Four [free characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) | How the Fellowship began, with a source for every step |
+| [CHANGELOG.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates) | What changed on the site and in the playlist, and why |
 | [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |
 | [CREDITS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits) | Who made what, and where the information comes from |
 | [MAINTAINING.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running) | How to run, copy or continue all of this yourself |

@@ -8,6 +8,7 @@
 - [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore)
 - [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters)
 - [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History)
+- [Updates](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates)
 - [Ideas](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas)
 - [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits)
 - [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
