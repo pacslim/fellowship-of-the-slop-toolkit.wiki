@@ -9,7 +9,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
-- **Hashtags for beginners**, with #PromoteOthers, are in the [promotion guide](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
+- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#just-for-fun-crypto-corner), just for fun.
