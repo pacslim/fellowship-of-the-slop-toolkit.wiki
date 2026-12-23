@@ -5,6 +5,7 @@
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
+| Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
@@ -14,7 +15,7 @@
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | The Great Muffin War, as told here | Milscap and Dawnix |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet is Milscap's, made with AI |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI |
 | [PROMPTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore), [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | Compiled by Claude for Milscap from the public posts linked there |
 | Projects | Their makers, named in [PROJECTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects) |

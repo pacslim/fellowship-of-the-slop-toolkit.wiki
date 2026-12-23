@@ -11,6 +11,7 @@
 - [Ideas](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas)
 - [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits)
 - [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
+- [Keep it running](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running)
 
 **[Website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)**
 
