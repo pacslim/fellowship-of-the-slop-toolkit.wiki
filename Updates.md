@@ -6,7 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 - **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#where-to-find-us), with a thread where creators share their links.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music), so the whole list is there.
-- **Prompts fill themselves in:** type your text in the box above a prompt, and *Copy* puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
+- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#characters-and-games), [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) and [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters).
 
 ## 23 December 2026
