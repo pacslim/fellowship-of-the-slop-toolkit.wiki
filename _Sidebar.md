@@ -1,0 +1,17 @@
+**[Home](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki)**
+
+- [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools)
+- [Which tool](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Which-tool)
+- [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts)
+- [Guides](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides)
+- [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects)
+- [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore)
+- [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters)
+- [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History)
+- [Ideas](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas)
+- [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits)
+- [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
+
+**[Website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)**
+
+[Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)

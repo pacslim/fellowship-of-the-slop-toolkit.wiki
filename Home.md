@@ -1,1 +1,50 @@
-Welcome to the fellowship-of-the-slop-toolkit wiki!
+[![A neon bakery where Dawnix, a man with a muffin blaster, a duck in a lab coat and Santa fight the Great Muffin War](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/muffin-patch.jpg)](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)
+
+# Fellowship of the Slop: open toolkit
+
+Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
+
+**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)
+
+## Try it now
+
+| | |
+|---|---|
+| [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
+| [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck |
+| [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
+| [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
+
+They run in your browser. Your pictures and characters are not uploaded.
+
+## Read
+
+| File | What you get |
+|---|---|
+| [TOOLS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools) | Free and open tools, with official links and licence warnings. In the spotlight: [Caveman](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#in-the-spotlight-caveman) |
+| [WHICH_TOOL.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Which-tool) | Which tool to pick for which job, for people and AI agents |
+| [PROMPTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) | Prompts and techniques we use ourselves, and what didn't work |
+| [GUIDES.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides) | Consistent characters, music, video, promotion and AI teamwork |
+| [PROJECTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects) | Radio, TV, games, music and challenges. Several are [open to join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join) |
+| [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
+| [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | MIRA-V, REINA and KAIRO are [free to use](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) |
+| [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) | How the Fellowship began, with a source for every step |
+| [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |
+| [CREDITS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits) | Who made what, and where the information comes from |
+
+## Join in
+
+1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.
+2. Post your work with **#FellowshipOfTheSlop**.
+3. Listen to the [YouTube collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [add your own AI video](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#8-listen-to-and-join-the-youtube-playlist).
+4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
+5. Leave a real comment for someone you don't know yet.
+
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix.
+
+## Privacy
+
+This repository contains only public information and Milscap's own material. Messages by other members of the private group chat are not in it. To add, correct or remove something about you, [read how](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in).
+
+*Real recognizes real.*
