@@ -1,3 +1,9 @@
+## Shout-out from Dawnix and Milscap
+
+![Five grinning green slime monsters on a graffiti wall, with the words Fellowship Gallery](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/gallery-shoutout.jpg)
+
+To everyone in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730): this site is full of your art, songs, clips, jokes and ideas. Thank you for making it, sharing it and cheering for each other. Real recognises real. Slop recognises slop.
+
 ## Who came up with what
 
 | Part | Credit |
