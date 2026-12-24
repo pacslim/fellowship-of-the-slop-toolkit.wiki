@@ -8,6 +8,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music), so the whole list is there.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#characters-and-games), [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) and [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters).
+- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join).
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects), and the founder's Christmas letter to Rick Rubin is in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History).
 
 ## 23 December 2026
