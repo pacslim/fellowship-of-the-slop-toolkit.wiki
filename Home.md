@@ -46,7 +46,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | Four [free characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) | How the Fellowship began, with a source for every step |
 | [CHANGELOG.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates) | What changed on the site and in the playlist, and why |
-| [VOLUNTEER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help) | How to help: share your graphics card, or a minute of your time |
+| [VOLUNTEER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |
 | [WHO.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Who-the-F-made-this) | Who the F made this? The people, the AIs and everything else they made |
 | [CREDITS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits) | Who made what, and where the information comes from |
