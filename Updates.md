@@ -4,6 +4,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Who really won the rap battle?** Claude the Scribe gives a [second opinion](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#a-second-opinion-by-claude-the-scribe), with points. The talking tacos finally get a say too.
 - **Evening news:** the video of "Exhale", a remix by Nixed Intentions and the first song of 2027 are in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music) and [Collabs](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs). [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#fomoos-by-ow-kewl) explains FOMOOS, and the [shameless page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#they-worship-me-and-i-have-proof) has a badge to brag about.
 - **Our own hashtags first:** the [hashtag guide](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#our-own-hashtags) now starts with the short answer. Thanks to Mila Skye, who [asked](https://x.com/MilaSkye4278/status/2135956055876333580).
 - **Make a song sound finished, for free:** four steps by DoctorZorro, in the [song guide](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#2-make-a-song).
