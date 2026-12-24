@@ -14,7 +14,7 @@ Short, practical guides. [CREDITS.md](https://github.com/pacslim/fellowship-of-t
 5. Throw away clips where the face changes. Fixing them later rarely works.
 6. Give the bible a version number, such as v1.3, so everyone uses the same one.
 
-For a series, use the same seed if your tool has one. On your own computer, you can train a small character model (LoRA) on 20 to 40 of your own images.
+For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
 
 ## 2. Make a song
 
