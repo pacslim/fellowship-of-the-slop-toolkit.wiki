@@ -5,6 +5,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **New page, [Collabs](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs):** what members make together, which worlds you can walk into, and who is [open for a collab](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs#open-for-a-collab). Everything on it was public already. The dates are in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#making-things-together).
+- **Slop medals for everyone:** the story is in [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
+- **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
+- **Faster and lighter:** every page loads 300 KB less, and the whole site in [one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) is half as big.
 - **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.
 - **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.
 - **A real slot machine:** the slop machine on the [home page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Home) now has rolling reels and a lever.
