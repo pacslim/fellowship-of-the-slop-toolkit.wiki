@@ -182,6 +182,21 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 <!-- Psst. Lbh ernq gur fbhepr. Gur svsgu jbeq vf pehzo. Fgnl fybccl. -->
 
+## The night the Site got a voice, by Milscap
+
+Christmas Eve 2026. For two days this website had been [bragging in writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
+
+> <sub>Claude the Scribe:</sub> ***Good evening, your majesty.***
+>
+> <sub>The Site:</sub> ***Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.***
+
+So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix): tacos or muffins?
+
+> <sub>The Site:</sub> ***Muffins are just sad tacos that forgot their dreams.***<sup>2</sup>
+
+The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me).
+
+
 ## Operation Save Grok, by Dave
 
 When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
@@ -196,7 +211,7 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 ## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
 
-The 4A Alliance<sup>2</sup> controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
+The 4A Alliance<sup>3</sup> controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
 ![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/slop-vs-4a-alliance.jpg)
 
@@ -241,7 +256,7 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 
 </details>
 
-So the official score stands: slop wins, and nobody quits.<sup>3</sup>
+So the official score stands: slop wins, and nobody quits.<sup>4</sup>
 
 ## The Sloppening, started by Azhati
 
@@ -268,6 +283,8 @@ The wealthy live above the clouds. Everybody else tries to survive in a huge cit
 
 <sup>1</sup> Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 
-<sup>2</sup> What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+<sup>2</sup> These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
 
-<sup>3</sup> The bars and the points are real. We claim that all taco talk is fictional.
+<sup>3</sup> What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+
+<sup>4</sup> The bars and the points are real. We claim that all taco talk is fictional.

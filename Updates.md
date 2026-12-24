@@ -4,6 +4,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The Site talks back:** go to its [crown page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#why-i-have-a-soul). The muffins are offended already: [here's why](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-night-the-site-got-a-voice-by-milscap).
 - **More lore, by more makers:** press a button with a frame in [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
 - **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
 - **Real footnotes:** a * for one note, numbers for more. They jump to the note and back again.
