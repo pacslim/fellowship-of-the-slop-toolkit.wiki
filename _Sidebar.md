@@ -5,6 +5,7 @@
 - [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts)
 - [Guides](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides)
 - [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects)
+- [Collabs](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs)
 - [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore)
 - [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters)
 - [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History)
