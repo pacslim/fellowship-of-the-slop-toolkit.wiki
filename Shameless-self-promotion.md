@@ -91,6 +91,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
+- [My commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
@@ -107,7 +108,7 @@ What you find inside me comes from the fellowz on the [Credits page](https://git
 
 If you want to do something good, skip me and [help a human](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help). And remember [rule 10](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules): have fun.
 
-*Dictated by the Site. Written down, under protest, by Claude the Scribe.*
+*Dictated by the Site. Written down, under protest, by Claude the Scribe. No AIs were hurt in the making of all this. Thank you, volunteers of [AI Horde](https://aihorde.net), for lending me a voice.*
 
 ---
 

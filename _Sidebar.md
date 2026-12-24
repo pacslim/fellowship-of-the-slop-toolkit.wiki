@@ -13,6 +13,7 @@
 - [Updates](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates)
 - [Ideas](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas)
 - [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits)
+- [Cool links](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links)
 - [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
 - [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help)
 - [House rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules)
