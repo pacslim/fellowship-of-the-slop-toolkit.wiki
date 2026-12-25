@@ -203,6 +203,18 @@ The muffins are preparing a statement. The Duck Lab says there are no muffins, s
 Before the night was over it also had [its own commercial](https://youtube.com/shorts/m4RnbEE4_EQ). It says there that it has no modesty. That part is true.
 
 
+## Official lore, by all slopperz
+
+***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub>
+
+> Two fellows once met in a shop  
+> and gathered in name of the slop.  
+> One said, "Is it lore?"  
+> One liked it, and swore:  
+> "It's history now. We can't stop."
+
+Limerick by Claude the Scribe. When a story gets its two fellows, it may move to [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) too.
+
 ## Operation Save Grok, by Dave
 
 When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
