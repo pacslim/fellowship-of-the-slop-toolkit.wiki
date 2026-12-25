@@ -5,6 +5,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#merry-xmas-from-dawnix).
+- **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
 - **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.
 - **There's an AI for that:** a search site for AI tools is new in [Cool links](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#pure-slop) and in [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#writing-research-and-agents).
 - **Christmas news:** the trailer of [Crisis of Infinite Slop](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music), and Christmas Day has begun in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History).
