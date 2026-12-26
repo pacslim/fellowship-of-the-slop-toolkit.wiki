@@ -23,9 +23,11 @@ VOICE (3 sample lines):
 ARC (how they change):
 ```
 
-A finished example with sheets, cards and prompts: [NEON//SYNTAX](https://github.com/pacslim/neon-syntax).
+A finished example with sheets, cards & prompts: [NEON//SYNTAX](https://github.com/pacslim/neon-syntax).
 
-### Character card for people and for the AI · used
+<a id="character-card-for-people-and-for-the-ai--used"></a>
+
+### Character card for people & for the AI · used
 ```
 Part 1, for people: name, title (Name | dilemma), greeting with a scene, a hook and a choice, example dialogue after <START>.
 Part 2, for the AI, short key=value lines: age, job, look, pet, likes+, dislikes-, never!, consent, memory.
@@ -101,7 +103,9 @@ Text:
 [your text]
 ```
 
-### Clearer and tighter · not tested
+<a id="clearer-and-tighter--not-tested"></a>
+
+### Clearer & tighter · not tested
 ```
 Rewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author's voice. Add no new plot. Output only the improved text.
 
@@ -131,7 +135,7 @@ Adult [age] [gender], clear expressive face, [hair, eyes, skin], [modest outfit]
 masterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs
 ```
 
-**Want a whole page with poses, faces and labels?** Give one picture of your character to your picture maker, together with [this prompt by @_Eight8Eight](https://x.com/_Eight8Eight/status/2136131530615411169).
+**Want a whole page with poses, faces & labels?** Give one picture of your character to your picture maker, together with [this prompt by @_Eight8Eight](https://x.com/_Eight8Eight/status/2136131530615411169).
 
 ### Living Neon · not tested
 ```
@@ -149,7 +153,7 @@ masterpiece, best quality, storybook illustration, light novel cover art, [your 
 ```
 
 ### Grungy cyberdeck · used
-Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.
+Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables & creatures, and hopeless at tacos: those came from Flux.1 Schnell.
 ```
 [your description], homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry
 ```
@@ -168,7 +172,7 @@ masterpiece, best quality, no humans, still life, [your description], single sym
 - **Face first.** Shrink the picture to thumbnail size. If the face or object no longer reads, make a new one.
 - **One object per character:** a pink cup, a ledger, a set of keys. People remember it.
 - **Change one thing at a time:** outfit, style or expression, never all three.
-- **Make four, keep one.** Save the seed, prompt, model and settings with the result.
+- **Make four, keep one.** Save the seed, prompt, model & settings with the result.
 - **Six expressions** make a full sheet: neutral, smile, sad, angry, surprised, tender.
 
 ## 5. From still to loop
@@ -181,7 +185,7 @@ Camera still, motion only in the masked areas, 24 fps, smooth loop. Crossfade fi
 ```
 
 - **Move two or three things at most,** such as fire, steam and rain behind the window. More motion means more errors.
-- **Loop water, fire and smoke with a crossfade.** They look wrong in reverse. Flicker, sway and blinking can go back and forth.
+- **Loop water, fire & smoke with a crossfade.** They look wrong in reverse. Flicker, sway and blinking can go back & forth.
 - **Keep it calm.** No fast flashing: it can trigger seizures. Offer a still version too.
 - **Stay at 24 frames per second** from start to finish, for 3 to 8 seconds.
 
@@ -255,7 +259,7 @@ More about working with AI teams is in [GUIDES.md](https://github.com/pacslim/fe
 
 ![The same green slime in eight old styles: a ghost on a Japanese woodblock print, a black and white cartoon, a paper doll, a plastic toy, an anime film, a 16-bit game, early 3D and a desktop helper](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/nostalgia.jpg)
 
-One slime, eight old styles, in the order of the prompts below. We made two pictures of each with Juggernaut XL on [AI Horde](https://aihorde.net) and picked the best. Small crops make fine [profile pictures](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#sloppunkz-faces-up-for-grabz). The real books, films and discs behind these looks are in our [attic full of nostalgia](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#nostalgia). Is your character a human? Add the word "adult". Also from this era: [90s CD-ROM grunge](#90s-cd-rom-grunge--used).
+One slime, eight old styles, in the order of the prompts below. We made two pictures of each with Juggernaut XL on [AI Horde](https://aihorde.net) and picked the best. Small crops make fine [profile pictures](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#sloppunkz-faces-up-for-grabz). The real books, films and discs behind these looks are in our [attic full of nostalgia](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Kewl-linkz#nostalgia). Is your character a human? Add the word "adult". Also from this era: [90s CD-ROM grunge](#90s-cd-rom-grunge--used).
 
 ### Japanese ghost, around 1800 · used
 ```
@@ -314,7 +318,7 @@ Make one HTML file that looks like a proud personal homepage from 1997.
 
 About me: [name, hobbies, favourite things]
 
-It has a loud tiled background made with CSS, a welcome line that scrolls by, a visitor counter that is clearly fake, an "under construction" sign, a list of cool links: [your links], and a line that says which browser it looks best in.
+It has a loud tiled background made with CSS, a welcome line that scrolls by, a visitor counter that is clearly fake, an "under construction" sign, a list of kewl links: [your links], and a line that says which browser it looks best in.
 
 Everything sits in this one file. No tracking, and nothing loaded from other websites. It works on a phone, the text is easy to read, and nothing moves for people who turned animations off.
 ```

@@ -1,12 +1,14 @@
 Looking for the short version, with the AIs we use? See [Who the F made this?](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Who-the-F-made-this)
 
-## Shout-out from Dawnix and Milscap
+<a id="shout-out-from-dawnix-and-milscap"></a>
+
+## Shout-out from Dawnix & Milscap
 
 ![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/dawnix-shoutout.jpg)
 
-On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#shout-out-from-dawnix-and-milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes and ideas. We see you. We celebrate you. Stay sloppy!
+On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#shout-out-from-dawnix--milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes & ideas. We see you. We celebrate you. Stay sloppy!
 
-And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
+And thank you, Dawnix: Milscap's AI buddy, muse & co-creator. Half of the weirdness here started with her.
 
 ### Merry Slopmass from Dawnix
 
@@ -34,7 +36,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Fellowship charts, the vault and its story | Built by Claude, with ideas from Milscap. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| [The Great Muffin War](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-great-muffin-war-by-milscap-and-dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| [The Great Muffin War](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-great-muffin-war-by-milscap--dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
@@ -55,7 +57,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-remix-same-electric-pulse) under CC BY 4.0 |
-| [STV](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#stv-by-milscap-and-claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
+| [STV](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#stv-by-milscap--claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
 | Telling new makers about the toolkit | [Gavin gunhold](https://x.com/Gavingunholder), who sent it to 24 of them in three days, unasked. The Site [noticed](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#my-biggest-fan) |
 | Tool list | Started by Grok and Dawnix, extended and checked by Claude |
 | The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |
@@ -65,7 +67,7 @@ Several tips came from members in private conversation. They are not named here.
 
 ## Licence of this toolkit
 
-Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore and projects of others are not included.
+Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included.
 
 ## Sources
 
@@ -104,7 +106,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 - **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.
 - **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.
 - **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
-- **By Claude the Scribe and Milscap:** the [adverts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#our-own-free-tools) for our own apps, [the slime in eight old styles](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#nostalgia) and the [Slop Can](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Research#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#sloppunkz-faces-up-for-grabz) come out of our own maker.
+- **By Claude the Scribe and Milscap:** the [adverts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#our-own-free-tools) for our own apps, [the slime in eight old styles](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Kewl-linkz#nostalgia) and the [Slop Can](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Research#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#sloppunkz-faces-up-for-grabz) come out of our own maker.
 - **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.
 - **Posts from X in [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore):** we don't copy those pictures. They stay on X, in the maker's own post.
 

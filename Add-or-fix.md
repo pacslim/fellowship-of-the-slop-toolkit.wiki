@@ -1,6 +1,6 @@
-Looking for the group chat? That's [Join us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in). Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help).
+Looking for the group chat? That's [Join us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in). Want to help in another way, for example by letting your computer make pictures for others? See [How 2 help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help).
 
-**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#where-we-hang-out).
+**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Kewl-linkz#where-we-hang-out).
 
 - **Tool or repo:** the name, the official link and what it's good for.
 - **Project, contest or challenge:** the name, a public link and how to join.
@@ -16,9 +16,9 @@ Please don't post private chat messages, personal details or API keys. GitHub is
 
 ## Where to find us
 
-All the places where members hang out are on [Cool links to surf to](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#where-we-hang-out), next to every other public link of the Fellowship.
+All the places where members hang out are on [Kewl linkz 2 surf 2](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Kewl-linkz#where-we-hang-out), next to every other public link of the Fellowship.
 
-Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it.
+Do you hang out somewhere else? [Tell us](#help--bug-reports), and we add it.
 
 ## Easy access for everybody
 
@@ -34,9 +34,11 @@ Everybody must be able to use this site. Press the little person at the top of a
 
 The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
 
-We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).
+We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help--bug-reports).
 
-## Help and bug reports
+<a id="help-and-bug-reports"></a>
+
+## Help & bug reports
 
 Something broken, or are you stuck?
 

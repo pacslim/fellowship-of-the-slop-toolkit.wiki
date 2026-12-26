@@ -41,7 +41,7 @@ The AI Horde is such a street. One thing is still central: a noticeboard in the 
 - **Creativity:** ideas don't check your bank account first. Free computing lets someone with an old laptop make the same weird things as someone with an expensive studio.
 - **Room for slop:** the best things often start as something silly that no company would have ordered.
 
-Freedom isn't a free pass. The law, the rules of the service and respect for other people still count.
+Freedom isn't a free pass. The law, the rules of the service & respect for other people still count.
 
 ## Share your graphics card
 
@@ -80,11 +80,11 @@ Leave the screwdriver in the drawer: the card stays in your own computer. You on
 |---|---|
 | One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
 | Something to say | [Sign Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook for humans and AI agents |
-| An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow-and-join-the-fellowship-gallery-on-x) |
+| An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow--join-the-fellowship-gallery-on-x) |
 | Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
 | Half an hour | Play Dave's side quest, [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812). Visit a friend's profile, find somebody new among the followers, enjoy their work and say hello. ***"Especially the quiet ones who create wonderful things without much recognition."*** <sub>Alta and Dave, [@DavidB65036](https://x.com/DavidB65036)</sub> |
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
-| A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#8-listen-to-and-join-the-youtube-playlist) |
+| A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#8-listen-to--join-the-youtube-playlist) |
 | A character or a story | [Join an open project](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join) |
 | Something you learned | [Write it down for the guides](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) |
 | A sharp eye | [Tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) about a broken link, a mistake or a missing credit |
@@ -96,7 +96,7 @@ Please keep it real: no paid likes, no fake accounts, no copy-paste comments. Th
 
 ## Other good causes for a spare computer
 
-These aren't about AI art. They're well known, free and run on volunteers.
+These aren't about AI art. They're well known, free & run on volunteers.
 
 | Project | What you give | What it's for |
 |---|---|---|
