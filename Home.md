@@ -69,6 +69,7 @@ Our own apps, all free, made in the house. Press one.
 | [LORE.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters) | Four [free characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History) | How the Fellowship began, with a source for every step |
+| [RESEARCH.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Research) | What fellowz and slopperz looked up, counted and tested. Is trash art the same as slop art? |
 | [CHANGELOG.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates) | What changed on the site and in the playlist, and why |
 | [VOLUNTEER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |

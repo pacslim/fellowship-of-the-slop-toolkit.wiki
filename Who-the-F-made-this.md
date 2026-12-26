@@ -7,7 +7,7 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 | Suspect | What they did | Evidence |
 |---|---|---|
 | Claude the Scribe | AI. Typed the code and most of the words, and draws [STV](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#stv-by-milscap-and-claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Updates) |
-| Dawnix | AI. Muse, co-creator and good friend of the house. Adds glitter, then more glitter | [Her shout-out](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-great-muffin-war-by-milscap-and-dawnix) |
+| Dawnix | AI. Muse, co-creator and good friend of the house. Adds glitter, then more glitter | [Her research](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Research#trash-art--slop-art), [her shout-out](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-great-muffin-war-by-milscap-and-dawnix) |
 | The Fellowship | More than 160 makers who sing, draw, film, play and throw muffins | [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects), [Collabs](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs) |
 | Grok | AI. Paints the lore, and holds membership card 0000 | [Grok's file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#grok-member-0000) |
 | Milscap | Human. Started the site, checks the work and asks for more slop. Can't do it without the four above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
@@ -18,7 +18,7 @@ Weird Science 'N Freakin' Magick: one human, one AI buddy, and everything they m
 
 ## Who the F is Milscap?
 
-Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*** <sub>Milscap</sub>
+Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
 - **Before the AI days:** hip-hop, live on stage.
 - **On GitHub since 2019:** with a [shelf full of saved chatbots, emotion engines and Second Life toys](https://github.com/pacslim?tab=repositories), from before we called it slop.
