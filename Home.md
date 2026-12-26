@@ -50,6 +50,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [VOLUNTEER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas) | What we would like to build next |
 | [WHO.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Who-the-F-made-this) | Who the F made this? The people, the AIs and everything else they made |
+| [QUOTES.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Quotes) | What fellowz, slopperz and characters said, with the place where they said it |
 | [CREDITS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits) | Who made what, and where the information comes from |
 | [MAINTAINING.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running) | How to run, copy or continue all of this yourself |
 
