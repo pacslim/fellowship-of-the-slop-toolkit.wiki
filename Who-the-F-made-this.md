@@ -26,7 +26,7 @@ Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*
 
 ## What the F is the Fellowship?
 
-People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), the [ten rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules) and [where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#where-to-find-us).
+People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), the [ten rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules) and [where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#where-to-find-us).
 
 ## Who the F pays for this?
 

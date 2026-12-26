@@ -69,6 +69,6 @@ These makers said it in public. The link goes to that post, so you can answer ri
 1. **Ask in public.** Answer one of the posts above, or write under something you love: "I hear a video in this. Shall we?"
 2. **Agree on three things first:** who does what, whose names go on it, and where it comes out. One message is enough.
 3. **Name everybody** in the first post, with their @. That is how people find the next collab.
-4. **Tell us**, and it goes on this page: [send your collab](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in).
+4. **Tell us**, and it goes on this page: [send your collab](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix).
 
-Is something wrong, or do you want to be taken off? [Tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in), no reason needed.
+Is something wrong, or do you want to be taken off? [Tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix), no reason needed.

@@ -1,5 +1,7 @@
 **[Home](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki)**
 
+- [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
+- [The fellowz](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/The-fellowz)
 - [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools)
 - [Which tool](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Which-tool)
 - [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts)
@@ -15,7 +17,7 @@
 - [Ideas](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas)
 - [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits)
 - [Cool links](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links)
-- [Join in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)
+- [Add or fix](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix)
 - [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help)
 - [House rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules)
 - [Shameless self promotion](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion)

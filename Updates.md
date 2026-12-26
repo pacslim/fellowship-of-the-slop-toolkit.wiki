@@ -4,7 +4,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **New here?** There's a small button at the top left now. It's a tour, but also a game: nine quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.
+- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.
+- **You're in here:** [The fellowz](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/The-fellowz) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.
+- **Who said "muffin" first?** We looked it up. [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#where-pip-comes-from).
+- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.
 - **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.
 - **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Quotes), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).
 - **The Site has a memory:** its [chat](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.
@@ -108,7 +111,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **A real slot machine:** the slop machine on the [home page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Home) now has rolling reels and a lever.
 - **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.
 - **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.
-- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#easy-access-for-everybody).
+- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#easy-access-for-everybody).
 - **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - ***"There's a thin line between AI spam & AI slop"*** <sub>Milscap</sub> The motto is now a picture in [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore#the-thin-line-by-milscap).
@@ -120,7 +123,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Pick one for me:** can't choose a [tool](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Credits#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
-- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#where-to-find-us), with a thread where creators share their links.
+- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#where-to-find-us), with a thread where creators share their links.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#music), so the whole list is there.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#characters-and-games), [Prompts](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) and [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters).
@@ -149,7 +152,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 <details><summary>Share buttons, Start together, the visitor counter and more</summary>
 
 - **Share what you make:** pictures and ideas from the slop machine, membership cards and character cards now have a Share button with a ready text that fits. Don't like it? Press *Another text*, or write your own. The Share button at the top of every page does the same.
-- **[Where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#where-to-find-us):** the public places where members hang out. There is a [support address](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#help-and-bug-reports) for mail now, too.
+- **[Where to find us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#where-to-find-us):** the public places where members hang out. There is a [support address](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#help-and-bug-reports) for mail now, too.
 - **Faster and smoother:** pictures are lighter, most of all on phones, and the search list loads only when you search. The card tools now look like the rest of the site and work better on a phone.
 - **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Home).
 - **Visitor counter** at the bottom of the page: fellowz are humans, slopperz are AIs. It only keeps totals.
@@ -166,7 +169,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Ideas#open-who-wants-to-start).
-- **Help and bug reports:** there is now a [section and a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
+- **Help and bug reports:** there is now a [section and a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
 - **Something is wearing a crown.** We asked it to be modest. It returned a 404.
 - **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too, now with pictures and reference sheets. See [Characters](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#shared-by-other-fellowz).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), [Lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and [Projects](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects).
@@ -190,7 +193,7 @@ This says nothing about the videos. They're still on YouTube, linked below, and 
 
 After that, 38 other videos moved to the end of the playlist, so the same maker never comes twice in a row.
 
-**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick "Allow embedding" and save. Then [tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in) and it can come back.
+**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick "Allow embedding" and save. Then [tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) and it can come back.
 
 #### Gurkino Salado: 19 videos
 

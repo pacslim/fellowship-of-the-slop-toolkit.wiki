@@ -59,7 +59,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |
 | The voice of the Site, on the [shameless page](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. Claude wrote the character and its [memory](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset), after ideas by Milscap. The stories in it belong to the makers named there |
 
-Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in).
+Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix).
 
 ## Licence of this toolkit
 

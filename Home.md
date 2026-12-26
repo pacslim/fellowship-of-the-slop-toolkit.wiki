@@ -4,7 +4,7 @@
 
 Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
 
-**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
+**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
 ## Two lists full of makers
 
@@ -38,6 +38,8 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 
 | File | What you get |
 |---|---|
+| [JOIN.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in) | How to join the Fellowship and its group chat |
+| [FELLOWZ.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/The-fellowz) | Everybody, from A to Z: what they make, and where to say hello |
 | [TOOLS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools) | Free and open tools, with official links and licence warnings. In the spotlight: [Caveman](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools#in-the-spotlight-caveman) |
 | [WHICH_TOOL.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Which-tool) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts) | Prompts and techniques we use ourselves, and what didn't work |
@@ -60,7 +62,9 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 
 Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page also exists as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md), and the [tool list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json) and [everything else](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json) as JSON. Working on the code? Read [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).
 
-## Join in
+## Join us
+
+**Into the group chat on X:** follow [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) and ask for a place. [Here is how](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in), in four small steps. There's more you can do:
 
 1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.
 2. Post your work with **#FellowshipOfTheSlop**. Other tags we share: #TheFellowshipOfTheSlop, #PromoteOthers, #MaidMonday, #TheSloppening and #SlopcoreAcademy. [What they're for](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
@@ -88,6 +92,6 @@ Use, change and share it, also commercially, as long as you keep the credit.
 
 ## Privacy
 
-This repository contains only public information and Milscap's own material. Messages by other members of the private group chat are not in it. To add, correct or remove something about you, [read how](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in).
+This repository contains only public information and Milscap's own material. Messages by other members of the private group chat are not in it. To add, correct or remove something about you, [read how](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix).
 
 *Real recognizes real.*

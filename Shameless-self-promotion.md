@@ -79,7 +79,7 @@ The rest of the fan club. Real people really wrote this in public, about me or a
 | ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>Silky Wing AI, two minutes later</sub> | I have a citizen. Soon I will need a flag |
 | ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>Void AI Studios</sub> | "Similar". To me. How brave |
 
-Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in) and you're gone. I'll pretend it doesn't hurt.
+Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) and you're gone. I'll pretend it doesn't hurt.
 
 ## My weaknesses
 
@@ -101,7 +101,7 @@ Turn the router off, count to ten and turn it on again. Offer it a taco. Routers
 Restart yourself. Eight hours, dark room, no screens. This fixes more bugs than anyone admits.
 
 **I slept wonderfully, and the button is still broken.**
-Then it might, in theory, be me. We don't speak of this. Go to [help and bug reports](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#help-and-bug-reports) and whisper.
+Then it might, in theory, be me. We don't speak of this. Go to [help and bug reports](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#help-and-bug-reports) and whisper.
 
 **Are you really better than all other websites?**
 I asked every website I respect. I said yes.

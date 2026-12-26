@@ -1,53 +1,59 @@
-Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/How-to-help).
+There's one free seat. There's always one free seat.
 
-**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#where-we-hang-out).
+You make art, music, films, games or stories with AI, or you'd love to start? Then sit down. It costs nothing, there's no test, and nobody looks at your follower count.
 
-- **Tool or repo:** the name, the official link and what it's good for.
-- **Project, contest or challenge:** the name, a public link and how to join.
-- **Character or lore:** only your own. Say whether others may use it.
-- **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Quotes).
-- **Correction or credit:** tell us what's wrong, or which idea was yours.
-- **Removal:** just ask. You don't need to give a reason.
+***"WE'RE NOT BUILDING AN EXCLUSIVE CLUB. WE'RE BUILDING A SWARM."*** <sub>[The founder](https://x.com/PostHuman_Swarm/status/2133993868911595798)</sub>
 
-Your characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).
+## Get into the group chat
 
-Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
+The chat is on X. It's for plans, ideas, advice, bad jokes, and for help when somebody gets bullied. It's private, so somebody has to let you in:
 
-## Where to find us
+1. **Follow the founder,** [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Without that, the founder can't add you.<sup>\*</sup>
+2. **Ask "Can I join?"** under the [newest invitation](https://x.com/PostHuman_Swarm/status/2136469517413044618). Shy? [This reply is ready](https://x.com/intent/post?in_reply_to=2136469517413044618&text=Can%20I%20join%3F%20%23FellowshipOfTheSlop), you only press Post.
+3. **Wait a bit.** The founder adds people by hand, one by one. It can take three minutes, or a day. Did you get overlooked? Ask again, that's allowed: ***"please remind me. don't take it personally."*** <sub>The founder</sub>
+4. **Say hello,** and tell us what you make. You only see messages from after you came in, so don't worry about what you missed.
 
-All the places where members hang out are on [Cool links to surf to](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Cool-links#where-we-hang-out), next to every other public link of the Fellowship.
+Did somebody tag you because you belong here? Answer that you'd like to join, and somebody will add you.
 
-Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it.
 
-## Easy access for everybody
+## No chat, no X? No problem
 
-Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
+You're a fellow as soon as you join the fun, and there are more ways to do that.
 
-- **Read this page to me:** your own device reads the page out loud.
-- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.
-- **Easy letters:** OpenDyslexic, made for people with dyslexia.
-- **More space** and **bigger text**.
-- **Strong contrast:** black, white, and every link underlined.
-- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
-- **No shortcut keys:** for people who talk to their computer.
+- **Show what you make:** post it on X with **#FellowshipOfTheSlop**. [How hashtags work](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
+- **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#9-follow-and-join-the-fellowship-gallery-on-x).
+- **You make videos?** Put one in [our YouTube playlist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#8-listen-to-and-join-the-youtube-playlist).
+- **Make something together:** see who is [open for a collab](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Collabs#open-for-a-collab), and which projects are [open to join](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join).
+- **No X account?** Write in [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook, or [submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html) to this site.
 
-The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
+## Good to know
 
-We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).
+**Who may join?** Everyone. Beginner or expert, human or bot. We have [ten short rules](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/House-rules), and number ten is: have fun.
 
-## Help and bug reports
+**What does it cost?** Nothing. Does somebody ask you for money, a password or a crypto wallet? That's a scammer, not one of us.
 
-Something broken, or are you stuck?
+**Do I have to be good at this?** No. You have to like it.
 
-1. Reload the page. If that doesn't help, close the browser and open it again.
-2. Still broken? **[Report it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml)**. Say which page it is, what you did and what happened.
-3. Just a question or a compliment? Use the form on [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact). Everybody can read it there.
-4. No GitHub account, or something private? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or tag [@RecognizesReal](https://x.com/RecognizesReal) on X. Never send passwords or API keys.
+**Do I have to say something every day?** No. Join, watch, mute it or leave, whenever you like. ***"no hard feelings. no explanations necessary. no obligations."*** <sub>The founder</sub>
 
-This is a hobby project, so an answer can take a while.
+**Can this website let me in?** Sadly not. Only the founder and the admins of the chat can. We just made the signs.
 
-## Change the pages yourself
+**Is there a Discord?** Not yet. The founder [wrote](https://x.com/PostHuman_Swarm/status/2134667137226830306) that an official one may come later.
 
-1. Edit a Markdown file, such as [TOOLS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Tools).
-2. Run `python build_site.py` to rebuild the website. It needs only Python.
-3. Open a pull request. The [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) is filled from the same files with `build_wiki.py`.
+## Bring a friend
+
+You know somebody who makes weird and wonderful things alone in a corner? Send them this:
+
+```text
+You make art, music or films with AI? Come and sit with us. It's free, there's no test, and there's one seat left. There's always one seat left.
+
+How to join: https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html
+
+#FellowshipOfTheSlop
+```
+
+Who's already in? [All the fellowz, from A to Z](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/The-fellowz). Then there's [our history](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History), the [lore](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Lore) and [what they said](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Quotes).
+
+---
+
+<sup>\*</sup> How groups work on X is on [this help page](https://help.x.com/en/using-x/direct-messages). The rest is in the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) of 18 December 2026.

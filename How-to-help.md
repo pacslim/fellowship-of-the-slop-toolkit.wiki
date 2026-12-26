@@ -86,9 +86,9 @@ Leave the screwdriver in the drawer: the card stays in your own computer. You on
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
 | A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#8-listen-to-and-join-the-youtube-playlist) |
 | A character or a story | [Join an open project](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Projects#open-to-join) |
-| Something you learned | [Write it down for the guides](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in) |
-| A sharp eye | [Tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in) about a broken link, a mistake or a missing credit |
-| Some code | [Change the site](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in#change-the-pages-yourself), or [keep a copy running](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running) |
+| Something you learned | [Write it down for the guides](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) |
+| A sharp eye | [Tell us](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix) about a broken link, a mistake or a missing credit |
+| Some code | [Change the site](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix#change-the-pages-yourself), or [keep a copy running](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Keep-it-running) |
 
 **And promote others.** Share someone else's work for every time you share your own. We use **#PromoteOthers** for that. New to hashtags? [This is how they work](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Guides#hashtags-for-beginners).
 

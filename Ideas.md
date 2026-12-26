@@ -1,4 +1,4 @@
-Things we'd like to see for AI creators. Pick one up, improve it, or [add your own](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Join-in).
+Things we'd like to see for AI creators. Pick one up, improve it, or [add your own](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Add-or-fix).
 
 ## Running
 | Idea | By | Link |
