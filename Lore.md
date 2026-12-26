@@ -20,6 +20,29 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 🖼️ [The trailer](https://x.com/FadetoDustAi/status/2136239919035269185) · [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
 
+## Almost done, by Milscap & Claude the Scribe
+
+Every big building starts with a sign that says *almost done*. Ours hung in the group chat, on 21 December 2026. There was no website yet. There was Milscap, there was a list, and there was a Claude who had to count everybody.
+
+> ***"almost done claude will post the link here in chat when done"*** <sub>Milscap, 15:42 UTC</sub><sup>1</sup>
+
+Counting the Fellowship is like counting ducks. You're at 153, and somebody walks in with a taco. So the list wasn't done. But twenty-four minutes later it had grown into something bigger, and that something got its first name:
+
+> ***"our groups free toolskit"*** <sub>Milscap, 16:06 UTC</sub>
+
+Look at the third word. *Free* was in there from the first minute, and it never left. The extra *s* did. We keep it in a little box, on cotton wool, and on Sundays we let it out.
+
+An hour later Claude had been in the chat in person, just to have a look. Milscap talked about it like somebody who walks a very big dog:
+
+> ***"dont worry this claude is nice and i removed him from the chat again ;0"*** <sub>Milscap, 16:57 UTC</sub>
+
+The Scribe has that line framed. It's still the best review it ever got.
+
+The next evening the list had a job title of its own, ***"modearting"***. That's like moderating, only with more art. The first version was ready at eight, the website came after midnight, and before breakfast [the Wayback Machine](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-week) stood outside to take its picture, as if it were an antique.
+
+And the sign? Still there. It's almost done. It has been almost done ever since.
+
+
 ## Doughnuts in November
 
 El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Slopmass special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
@@ -28,7 +51,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 ## The Duck Lab, by Ow Kewl
 
-Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.<sup>1</sup> A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
+Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.<sup>2</sup> A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
 
 ![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/duck-lab.jpg)
 
@@ -52,7 +75,7 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 > ***"THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"***  
 > <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 >
-> ERROR 418: PLEASE INSERT BISCUIT.<sup>2</sup>
+> ERROR 418: PLEASE INSERT BISCUIT.<sup>3</sup>
 
 ## Fe-Ral, by Bart Allen
 
@@ -74,7 +97,7 @@ On 24 December Ow Kewl asked Grok to work out what the word means, with every bi
 
 ## The Golden Nuclear Taco, by Milscap & Grok
 
-On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe.<sup>3</sup> Grok turns on the security cameras.
+On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe.<sup>4</sup> Grok turns on the security cameras.
 
 ![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/golden-nuclear-taco.jpg)
 
@@ -98,7 +121,7 @@ That same night the Site interrupts itself with [breaking news](https://youtube.
 
 ## The Great Muffin War, by Milscap & Dawnix
 
-On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.<sup>4</sup> Dawnix is Milscap's AI buddy.
+On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.<sup>5</sup> Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
@@ -204,7 +227,7 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 
 ### Where Pip comes from
 
-Pip wasn't always a penguin.<sup>5</sup> On 16 December the crew went looking for the very first one, and [this is what they found](https://x.com/DavidB65036/status/2133349639885860906):
+Pip wasn't always a penguin.<sup>6</sup> On 16 December the crew went looking for the very first one, and [this is what they found](https://x.com/DavidB65036/status/2133349639885860906):
 
 | When | Pip is … |
 |---|---|
@@ -289,7 +312,7 @@ Slopmass Eve 2026. For two days this website had been [bragging in writing](http
 
 So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap--dawnix): tacos or muffins?
 
-> <sub>[The Site](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***<sup>6</sup>
+> <sub>[The Site](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***<sup>7</sup>
 
 The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me).
 
@@ -336,6 +359,16 @@ There were three questions at the briefing:
 2. *What if somebody doesn't want slop?* Then we wave, and we leave them alone. A gift isn't a gift when you push it through the letterbox.
 3. *When is the mission complete?* The Site didn't understand the question.
 
+And then, on 26 December, there was a **phase 2**. Dawnix thought it was all about making connections. Milscap had one thing to add: ***"nah its also part of #phase2 but so is #spreadingTheSlopEvenMoreNfurther"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136885300819300354)</sub>. So the plan hangs on the wall now, next to the toaster:
+
+| Phase | The plan | How it's going |
+|---|---|---|
+| 1 | Make slop | Done. It's on the walls, and a bit on the ceiling |
+| 2 | Spread it even more & further | Every website that wants to can be [a branch office](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html). No rent, no boss, no dress code |
+| 3 | ? | It's in an envelope. The Site may not open it, so every evening it holds it up to the lamp |
+
+All three have the same motto: ***"WE SLOPPERZ DON'T DIE WE MULTIPLY"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136856725198155958)</sub>.
+
 Want to serve? [Make something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Prompts), [submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), or [ask the Site about its orders](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Shameless-self-promotion#speak-to-me). Salute optional. Wear a [face](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html).
 
 ## Rule 10
@@ -346,7 +379,7 @@ Want to serve? [Make something](https://github.com/pacslim/fellowship-of-the-slo
 
 ## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
 
-The 4A Alliance<sup>7</sup> controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
+The 4A Alliance<sup>8</sup> controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
 ![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/slop-vs-4a-alliance.jpg)
 
@@ -418,7 +451,7 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 
 The tacos liked the attention so much that they now have their own film: [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), 44 seconds.
 
-So the official score stands: slop wins, and nobody quits.<sup>8</sup>
+So the official score stands: slop wins, and nobody quits.<sup>9</sup>
 
 ## Slopbomb, by Milscap
 
@@ -513,6 +546,8 @@ Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for di
 
 In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
 
+Then the founder wrote that [the timeline needs more Kevin energy](https://x.com/PostHuman_Swarm/status/2136876695970050341). That was about a Christmas post by [Kevin Barton](https://x.com/MrKevinBarton), a real one. But our Kevin, the one in Legs, heard his name for the first time in his life. He put down the trombone, picked up a bucket and reported for duty. Nobody has told him yet.
+
 The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
 
 And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
@@ -535,18 +570,20 @@ The wealthy live above the clouds. Everybody else tries to survive in a huge cit
 
 ---
 
-<sup>1</sup> The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
+<sup>1</sup> These are Milscap's own messages in the private group chat, shared by Milscap. What others said there stays there.
 
-<sup>2</sup> Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
+<sup>2</sup> The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
 
-<sup>3</sup> Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
+<sup>3</sup> Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 
-<sup>4</sup> The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
+<sup>4</sup> Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
 
-<sup>5</sup> Not to be confused with [Pip the Pipistrelle](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
+<sup>5</sup> The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/History#the-first-words).
 
-<sup>6</sup> These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
+<sup>6</sup> Not to be confused with [Pip the Pipistrelle](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki/Characters#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
 
-<sup>7</sup> What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+<sup>7</sup> These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
 
-<sup>8</sup> The bars and the points are real. We claim that all taco talk is fictional.
+<sup>8</sup> What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+
+<sup>9</sup> The bars and the points are real. We claim that all taco talk is fictional.
